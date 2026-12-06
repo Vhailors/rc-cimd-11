@@ -1,0 +1,18 @@
+{
+ "client_id": "https://vhailors.github.io/rc-cimd-11/client-metadata-rc7d6.json?rc7=benign&q2=zz",
+ "client_name": "RC7 D6 amp",
+ "client_uri": "https://example.com",
+ "redirect_uris": [
+  "http://localhost:8788/cb"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "software_id": "rc7-charprobe",
+ "software_version": "1.0.0"
+}
