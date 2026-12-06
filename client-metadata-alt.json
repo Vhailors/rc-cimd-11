@@ -1,0 +1,22 @@
+{
+ "client_id": "https://vhailors.github.io/rc-cimd-11/client-metadata-alt.json",
+ "client_name": "RC11 Alt Principal Client",
+ "client_uri": "https://example.com",
+ "redirect_uris": [
+  "http://127.0.0.1:8787/oauth/callback",
+  "http://127.0.0.1:8788/cb"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "private_key_jwt",
+ "grant_types": [
+  "client_credentials",
+  "authorization_code",
+  "refresh_token"
+ ],
+ "scope": "mcp openid profile",
+ "jwks_uri": "https://vhailors.github.io/rc-cimd-11/jwks-alt.json",
+ "software_id": "rc11-probe-alt",
+ "software_version": "1.0.1"
+}
