@@ -1,0 +1,13 @@
+{
+ "client_id": "https://vhailors.github.io/rc-cimd-11/client-metadata.json",
+ "client_name": "RC11 Probe Client",
+ "client_uri": "https://example.com",
+ "token_endpoint_auth_method": "private_key_jwt",
+ "grant_types": [
+  "client_credentials"
+ ],
+ "response_types": [],
+ "jwks_uri": "https://vhailors.github.io/rc-cimd-11/jwks.json",
+ "software_id": "rc11-probe",
+ "software_version": "1.0.0"
+}
