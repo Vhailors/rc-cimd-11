@@ -2,12 +2,21 @@
  "client_id": "https://vhailors.github.io/rc-cimd-11/client-metadata.json",
  "client_name": "RC11 Probe Client",
  "client_uri": "https://example.com",
+ "redirect_uris": [
+  "http://127.0.0.1:8787/oauth/callback",
+  "http://localhost:8787/oauth/callback"
+ ],
+ "response_types": [
+  "code"
+ ],
  "token_endpoint_auth_method": "private_key_jwt",
  "grant_types": [
-  "client_credentials"
+  "client_credentials",
+  "authorization_code",
+  "refresh_token"
  ],
- "response_types": [],
+ "scope": "mcp openid profile",
  "jwks_uri": "https://vhailors.github.io/rc-cimd-11/jwks.json",
  "software_id": "rc11-probe",
- "software_version": "1.0.0"
+ "software_version": "1.0.1"
 }
